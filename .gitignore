@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+*.egg-info/
+dist/
+build/
+dev.db
+*.sqlite3
+
+# Environment files — never commit secrets
+.env
+backend/.env
+
+# Uploaded product images
+backend/uploads/
+
+# Node
+node_modules/
+frontend/dist/
+frontend/.vite/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+nohup.out
+*.log
+
+# Large data files
+product_data.csv
+
+# Assignment PDFs — not needed in source repo
+Digital Automation - Design Team.pdf
+Problem Statement Interview.pdf
